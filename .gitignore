@@ -1,0 +1,28 @@
+# Build output
+target/
+build/
+out/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and local config
+*.log
+logs/
+.env
+application-local.*
+
+# Claude Code local settings
+.claude/settings.local.json

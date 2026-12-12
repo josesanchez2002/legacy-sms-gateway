@@ -1,0 +1,6 @@
+id,name,country,balance,monthlyQuota,sentThisMonth
+C001,Brightside Dental,AU,25.00,500,12
+C002,Kiwi Plumbing Ltd,NZ,10.00,200,199
+C003,"Smith, Jones & Partners",AU,100.00,1000,0
+C004,Harbour Physio,AU,5.00,300,300
+C005,Global Freight Co,US,50.00,1000,10
