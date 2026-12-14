@@ -14,7 +14,7 @@ readable code matter more than speed or cleverness.
 - Java 21, Spring Boot 4.2 (Spring MVC, JDBC, Actuator)
 - H2 in-memory database for now (no Docker needed). Postgres and Testcontainers come back later.
 - Flyway for all schema changes
-- Maven, via the wrapper (`./mvnw`). Do not assume a global `mvn`.
+- Maven, We assume that we have a global maven installed and it is on the PATH: `mvn`.
 - JUnit 5, AssertJ, Mockito
 - GitHub Actions for CI
 
@@ -22,9 +22,9 @@ readable code matter more than speed or cleverness.
 
 | Task | Command |
 |---|---|
-| Build and run all tests | `./mvnw verify` |
-| Run one test class | `./mvnw test -Dtest=FlywayMigrationTest` |
-| Run the app | `./mvnw spring-boot:run` |
+| Build and run all tests | `mvn verify` |
+| Run one test class | `mvn test -Dtest=FlywayMigrationTest` |
+| Run the app | `mvn spring-boot:run` |
 | Health check | `curl localhost:8080/actuator/health` |
 
 Tests use the in-memory H2 database, so no Docker is needed. Data is lost on
@@ -85,6 +85,10 @@ look instead. `FakeCarrierController` is a test stand-in, not part of the kata.
 - Do not delete, skip or weaken an existing test to make the build pass.
 - Run `./mvnw verify` before saying a task is done, and report the result
   honestly, including skipped tests.
+- Consider do happy and not happy path for unit tests
+- Each test should start with "should..."
+- Try to mock dependencies.
+- Test for expected exceptions
 
 ## How to work with me (Jose)
 

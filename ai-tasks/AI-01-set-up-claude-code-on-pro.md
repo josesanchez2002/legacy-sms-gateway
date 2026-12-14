@@ -16,8 +16,8 @@ Out:
 - API keys, Console billing, Claude Code GitHub Actions (those need API credits).
 
 ## Acceptance criteria
-- [ ] `/status` shows you signed in on the Pro plan, not an API key.
-- [ ] No `ANTHROPIC_API_KEY` set anywhere (shell profile, IDE, `.env`).
-- [ ] `notes/ai-usage.md` says what you do when you hit the five-hour limit (answer: stop and wait, decline credits).
+- [X] `/status` shows you signed in on the Pro plan, not an API key.
+- [X] No `ANTHROPIC_API_KEY` set anywhere (shell profile, IDE, `.env`).
+- [X] `notes/ai-usage.md` says what you do when you hit the five-hour limit (answer: stop and wait, decline credits).
 
 Docs: https://support.claude.com/en/articles/11145838

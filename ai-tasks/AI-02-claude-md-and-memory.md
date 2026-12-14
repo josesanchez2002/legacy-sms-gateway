@@ -16,8 +16,8 @@ Out:
 - Long architecture docs inside CLAUDE.md. Link to them instead.
 
 ## Acceptance criteria
-- [ ] CLAUDE.md is under about 150 lines and every command in it runs.
-- [ ] Ask in a fresh session "what rules must you follow in this repo?" and its answer matches the file.
-- [ ] A short note in `notes/agent-log.md`: what `/init` found that you missed, and what it got wrong.
+- [X] CLAUDE.md is under about 150 lines and every command in it runs.
+- [X] Ask in a fresh session "what rules must you follow in this repo?" and its answer matches the file.
+- [-] A short note in `notes/agent-log.md`: what `/init` found that you missed, and what it got wrong.
 
 Docs: https://code.claude.com/docs/en/memory

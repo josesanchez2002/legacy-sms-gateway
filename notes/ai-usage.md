@@ -1,0 +1,1 @@
+In case we reach the daily limit and / or the weekly limit, we should STOP and WAIT and DO NOT accept extra credits.

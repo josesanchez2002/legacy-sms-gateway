@@ -16,9 +16,9 @@ Out:
 - Bypass-permissions mode on your own machine.
 
 ## Acceptance criteria
-- [ ] `./mvnw verify` runs without a prompt; `git push` is refused by the settings, not by you.
-- [ ] Asking Claude to read a dummy `.env` file is refused.
-- [ ] `settings.local.json` is in `.gitignore`.
-- [ ] Notes on the three modes and on prompt injection in `notes/agent-log.md`.
+- [-] `./mvnw verify` runs without a prompt; `git push` is refused by the settings, not by you.
+- [-] Asking Claude to read a dummy `.env` file is refused.
+- [-] `settings.local.json` is in `.gitignore`.
+- [-] Notes on the three modes and on prompt injection in `notes/agent-log.md`.
 
 Docs: https://code.claude.com/docs/en/permissions, https://code.claude.com/docs/en/permission-modes, https://code.claude.com/docs/en/settings

@@ -1,34 +1,25 @@
-# sms-gateway
+# AI-assisted development tasks
 
-A Spring Boot SMS gateway, built as a reference project for AI-assisted Java
-development. It starts as a deliberately bad legacy service that gets fixed
-and refactored one task at a time.
+Tasks for learning Claude Code on this project with Claude Pro only (no API key, no extra cost). Same format as `tasks/`: Context, Scope, Acceptance criteria. They use the fix-it tasks as practice material but never give their answers.
 
-## Run it
+Suggested order: AI-01 to AI-03 first (setup and safety), then AI-04 to AI-06 while you do fix-it tasks 01 to 06, then AI-07 to AI-11 while you do the rest. AI-12 and AI-13 run alongside everything; AI-14 and AI-15 at the end.
 
-Needs Java 21 only (in-memory H2 database, no Docker).
+| # | Task | Area |
+|---|---|---|
+| AI-01 | Set up Claude Code on Pro, no surprise costs | Setup |
+| AI-02 | Make CLAUDE.md yours | Context |
+| AI-03 | Permissions: let it build, stop it pushing | Safety |
+| AI-04 | Map the legacy code, read-only | Understanding code |
+| AI-05 | Plan first, then code (task 06) | Workflow |
+| AI-06 | Agent-written tests, human-checked (tasks 01-05) | Testing |
+| AI-07 | Hooks | Automation |
+| AI-08 | Write your own skills | Skills |
+| AI-09 | Subagents: reviewer, test writer, leak hunter | Agents |
+| AI-10 | A review loop for every fix | Workflow |
+| AI-11 | MCP basics: connect one tool | Integrations |
+| AI-12 | Prompting and context experiments | Learning |
+| AI-13 | Catch the agent being wrong | Learning |
+| AI-14 | Run Claude from a script (headless) | Automation |
+| AI-15 | Retrospective and resume material | Career |
 
-```bash
-./mvnw verify                 # build and run all tests
-./mvnw spring-boot:run        # start the app; Flyway migrates the database on startup
-curl localhost:8080/actuator/health
-curl -H 'Content-Type: application/json' -XPOST localhost:8080/api/sms -d '{"to":"+61400111222","text":"hello"}'
-```
-
-## The kata
-
-- Legacy code: `src/main/java/dev/josesanchez/smsgateway/legacy/`
-- What to fix: [`tasks/`](tasks/README.md), one file per problem
-- Learning Claude Code on this repo: [`ai-tasks/`](ai-tasks/README.md)
-- Fake carrier: numbers ending in `0000` fail, numbers ending in `9999` time out
-
-## Status
-
-- [x] Spring Boot 4.2 skeleton, Java 21, Maven wrapper
-- [x] H2 in-memory database, Flyway `V1__create_sms_message.sql`
-- [x] Legacy package with seeded problems, and task files
-- [x] CLAUDE.md for AI agents
-- [ ] Tasks 01 to 25
-- [ ] AI tasks AI-01 to AI-15
-- [ ] CI with GitHub Actions
-- [ ] Postgres and Testcontainers (later)
+Feature details were checked against the Claude Code docs on 12 Dec 2026 (https://code.claude.com/docs). Claude Code changes often; if a command differs, trust the docs and update the task.
